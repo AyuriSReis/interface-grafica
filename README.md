@@ -1,10 +1,12 @@
-# 🛣️ Segurança Viária CE — API Pública (FastAPI + DuckDB) & Interface Visual de Dados Abertos
-
-[![Interface Web](https://img.shields.io/badge/Interface%20Visual-%2Fexplorar-B91C1C?style=for-the-badge&logo=google-chrome&logoColor=white)](https://api-seguranca-viaria-ce.onrender.com/explorar)
-[![Swagger OpenAPI](https://img.shields.io/badge/OpenAPI%20%2F%20Swagger-%2Fdocs-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://api-seguranca-viaria-ce.onrender.com/docs)
-[![DuckDB](https://img.shields.io/badge/OLAP%20Engine-DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)](./app/db.py)
-[![Docker + Pytest](https://img.shields.io/badge/CI%2FCD-Docker%20%2B%20Pytest-2496ED?style=for-the-badge&logo=docker&logoColor=white)](./.github/workflows/ci.yml)
-[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-2563EB?style=for-the-badge)](./LICENSE)
+<div align="center">
+  <img src="./assets/repo-banner.svg" width="100%" alt="Segurança Viária CE — API Pública & Interface Visual" />
+  <br/><br/>
+  <a href="https://api-seguranca-viaria-ce.onrender.com/explorar"><img src="https://img.shields.io/badge/LIVE%20APP-INTERFACE%20%2FEXPLORAR-10141B?style=for-the-badge&labelColor=DC2626" alt="Interface /explorar" /></a>&nbsp;
+  <a href="https://api-seguranca-viaria-ce.onrender.com/docs"><img src="https://img.shields.io/badge/OPENAPI-SWAGGER%20%2FDOCS-10141B?style=for-the-badge&labelColor=171C26" alt="Swagger" /></a>&nbsp;
+  <a href="./app/db.py"><img src="https://img.shields.io/badge/ENGINE-FASTAPI%20%2B%20DUCKDB-10141B?style=for-the-badge&labelColor=171C26" alt="DuckDB" /></a>&nbsp;
+  <a href="https://github.com/AyuriSReis"><img src="https://img.shields.io/badge/PROJETO-UFC%20DADOS%20ABERTOS-10141B?style=for-the-badge&labelColor=171C26" alt="UFC" /></a>
+</div>
+<br/>
 
 **Dados analíticos de acidentes nas rodovias federais do Ceará (PRF + IBGE + Open-Meteo), com interface de consulta guiada no navegador (`/explorar`) e API RESTful pública (`/api/v1`) servida via FastAPI e DuckDB.**
 
