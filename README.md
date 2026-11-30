@@ -1,18 +1,12 @@
 <div align="center">
-  <img src="./assets/repo-banner.svg" width="100%" alt="Segurança Viária CE — API Pública & Interface Visual" />
-  <br/><br/>
-  <a href="https://api-seguranca-viaria-ce.onrender.com/explorar"><img src="https://img.shields.io/badge/LIVE%20APP-INTERFACE%20%2FEXPLORAR-10141B?style=for-the-badge&labelColor=DC2626" alt="Interface /explorar" /></a>&nbsp;
-  <a href="https://api-seguranca-viaria-ce.onrender.com/docs"><img src="https://img.shields.io/badge/OPENAPI-SWAGGER%20%2FDOCS-10141B?style=for-the-badge&labelColor=171C26" alt="Swagger" /></a>&nbsp;
-  <a href="./app/db.py"><img src="https://img.shields.io/badge/ENGINE-FASTAPI%20%2B%20DUCKDB-10141B?style=for-the-badge&labelColor=171C26" alt="DuckDB" /></a>&nbsp;
-  <a href="https://github.com/AyuriSReis"><img src="https://img.shields.io/badge/PROJETO-UFC%20DADOS%20ABERTOS-10141B?style=for-the-badge&labelColor=171C26" alt="UFC" /></a>
+  <img src="./assets/repo-banner.svg" width="100%" alt="Segurança Viária nas BRs do Ceará" />
 </div>
+
 <br/>
 
-**Dados analíticos de acidentes nas rodovias federais do Ceará (PRF + IBGE + Open-Meteo), com interface de consulta guiada no navegador (`/explorar`) e API RESTful pública (`/api/v1`) servida via FastAPI e DuckDB.**
+**Dados de acidentes nas rodovias federais do Ceará (PRF, IBGE e Open-Meteo), com consulta simples no navegador (`/explorar`) e API pública (`/api/v1`) feita com FastAPI e DuckDB.**
 
-> 👥 **Projeto Colaborativo (Universidade Federal do Ceará — UFC):**  
-> Desenvolvido em equipe por **Ayuri Reis**, **Victor**, **Felipe**, **Eduardo** e **Jorge** sobre a camada *Gold* do *Ceará Road Safety Data Platform*.  
-> - **Atuação de Ayuri Reis no projeto:** Engenharia de Documentação Interativa (*OpenAPI/Swagger `/docs`*), UX & Experiência do Usuário, Condução de Testes de Usabilidade com Público Externo, Auditoria de Telemetria de Acesso (`scripts/summarize_access.py`) e Testes Automatizados de Contrato OpenAPI (`tests/test_api.py`).
+> **Projeto em equipe na UFC:** desenvolvido por **Ayuri Reis**, **Victor**, **Felipe**, **Eduardo** e **Jorge** sobre a camada *Gold* do *Ceará Road Safety Data Platform*. No grupo, fiquei responsável pela documentação interativa no Swagger (`/docs`), testes de usabilidade com pessoas de fora da equipe, script de contagem de acessos (`scripts/summarize_access.py`) e testes automatizados do contrato OpenAPI (`tests/test_api.py`).
 
 ## Comece por aqui
 
