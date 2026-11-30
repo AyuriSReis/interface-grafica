@@ -1,6 +1,16 @@
-# Segurança Viária CE
+# 🛣️ Segurança Viária CE — API Pública (FastAPI + DuckDB) & Interface Visual de Dados Abertos
 
-**Dados de acidentes nas rodovias federais do Ceará, com consulta simples no navegador e API pública para reutilização.** A iniciativa acadêmica da UFC, na Trilha A de dados abertos, utiliza como infraestrutura a camada Gold do **Ceará Road Safety Data Platform**, que prepara dados da PRF, IBGE e Open-Meteo.
+[![Interface Web](https://img.shields.io/badge/Interface%20Visual-%2Fexplorar-B91C1C?style=for-the-badge&logo=google-chrome&logoColor=white)](https://api-seguranca-viaria-ce.onrender.com/explorar)
+[![Swagger OpenAPI](https://img.shields.io/badge/OpenAPI%20%2F%20Swagger-%2Fdocs-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://api-seguranca-viaria-ce.onrender.com/docs)
+[![DuckDB](https://img.shields.io/badge/OLAP%20Engine-DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)](./app/db.py)
+[![Docker + Pytest](https://img.shields.io/badge/CI%2FCD-Docker%20%2B%20Pytest-2496ED?style=for-the-badge&logo=docker&logoColor=white)](./.github/workflows/ci.yml)
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-2563EB?style=for-the-badge)](./LICENSE)
+
+**Dados analíticos de acidentes nas rodovias federais do Ceará (PRF + IBGE + Open-Meteo), com interface de consulta guiada no navegador (`/explorar`) e API RESTful pública (`/api/v1`) servida via FastAPI e DuckDB.**
+
+> 👥 **Projeto Colaborativo (Universidade Federal do Ceará — UFC):**  
+> Desenvolvido em equipe por **Ayuri Reis**, **Victor**, **Felipe**, **Eduardo** e **Jorge** sobre a camada *Gold* do *Ceará Road Safety Data Platform*.  
+> - **Atuação de Ayuri Reis no projeto:** Engenharia de Documentação Interativa (*OpenAPI/Swagger `/docs`*), UX & Experiência do Usuário, Condução de Testes de Usabilidade com Público Externo, Auditoria de Telemetria de Acesso (`scripts/summarize_access.py`) e Testes Automatizados de Contrato OpenAPI (`tests/test_api.py`).
 
 ## Comece por aqui
 
@@ -9,7 +19,7 @@
 | **Consultar sem programar**: município, rodovias e trechos de 10 km | [Interface /explorar](https://api-seguranca-viaria-ce.onrender.com/explorar) |
 | **Explorar os endpoints JSON** e seus parâmetros | [Swagger /docs](https://api-seguranca-viaria-ce.onrender.com/docs) |
 | **Conferir o estado da API e do banco** | [Status /health](https://api-seguranca-viaria-ce.onrender.com/health) |
-| **Sugerir melhorias ou comunicar problemas** | [GitHub Issues](https://github.com/ayurireiscentraldedados/interface-grafica/issues) |
+| **Sugerir melhorias ou comunicar problemas** | [GitHub Issues](https://github.com/AyuriSReis/interface-grafica/issues) |
 
 **Sobre a publicação:** a interface `/explorar` e o redirecionamento da página inicial fazem parte do código desta versão. Para aparecerem no Render, a alteração precisa ser integrada à branch implantada e o deploy precisa terminar. Confirme a URL antes de convidar pessoas externas para testar.
 
